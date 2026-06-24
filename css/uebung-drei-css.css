@@ -1,0 +1,4 @@
+* {padding: 5px;}
+h1, h2 {color:gray;}
+h2 ~ p {font-style: italic;}
+a[href*="mydomain"] {color: green;}
